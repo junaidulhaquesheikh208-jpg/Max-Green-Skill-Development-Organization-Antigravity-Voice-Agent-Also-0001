@@ -1,0 +1,10 @@
+streamlit
+chromadb
+langchain-groq
+langchain-community
+fastapi
+uvicorn
+python-dotenv
+pandas
+sentence-transformers
+pysqlite3-binary ; sys_platform == 'linux'
